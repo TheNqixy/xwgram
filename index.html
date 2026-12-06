@@ -514,6 +514,10 @@
 
         } catch (e) { console.error("Ошибка отправки: ", e); }
     };
+<script>
+    if ('serviceWorker' in navigator) {
+        navigator.serviceWorker.register('sw.js');
+    }
 </script>
 </body>
 </html>
