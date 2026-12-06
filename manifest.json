@@ -4,6 +4,7 @@
   "description": "Мессенджер Xwgram на базе Firebase",
   "start_url": "index.html",
   "display": "standalone",
+  "orientation": "portrait",
   "background_color": "#121212",
   "theme_color": "#bb86fc",
   "icons": [
@@ -12,6 +13,13 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/5968/5968841.png",
+      "sizes": "512x512",
+      "type": "image/png"
     }
   ]
 }
