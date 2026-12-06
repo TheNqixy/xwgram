@@ -1,6 +1,7 @@
 {
   "name": "Xwgram",
   "short_name": "Xwgram",
+  "description": "Мессенджер Xwgram на базе Firebase",
   "start_url": "index.html",
   "display": "standalone",
   "background_color": "#121212",
@@ -9,7 +10,8 @@
     {
       "src": "https://cdn-icons-png.flaticon.com/512/5968/5968841.png",
       "sizes": "512x512",
-      "type": "image/png"
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
